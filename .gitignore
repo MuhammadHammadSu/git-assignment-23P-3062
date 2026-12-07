@@ -1,0 +1,5 @@
+# compiled Java classes
+*.class
+
+# secrets / environment variables
+.env
